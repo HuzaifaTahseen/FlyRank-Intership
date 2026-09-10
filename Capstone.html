@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Data-Driven Content Opportunity Model for Search Performance</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;max-width:900px;margin:40px auto;padding:0 22px;line-height:1.65;color:#14151a}
+h1,h2{line-height:1.2} .hero{padding:36px 0;border-bottom:1px solid #ddd}
+.card{padding:20px;border:1px solid #ddd;border-radius:12px;margin:20px 0}
+.metric{font-size:2rem;font-weight:700}.muted{color:#666}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #ddd;padding:10px;text-align:left}
+</style>
+</head>
+<body>
+<div class="hero">
+<h1>A Data-Driven Content Opportunity Model for Search Performance</h1>
+<p class="muted">Refresh / Content Opportunity Scoring · FlyRank ML Internship</p>
+</div>
+
+<section>
+<h2>Abstract</h2>
+<p>This study asks which anonymized content items should be prioritized for review using measurable search-performance signals. A transparent baseline is compared with a Random Forest model using a client-grouped validation split. The model is evaluated with Precision@50 because the operational output is a ranked review queue. Results are directional decision-support rather than evidence of causality or a prediction of Google's ranking algorithm. All final numbers below must be generated from the executed capstone notebook.</p>
+</section>
+
+<section><h2>Problem statement</h2>
+<p>Content teams face a prioritization problem: not every page can be reviewed at the same time. The decision supported by this study is which anonymized content items should receive attention first based on measured performance patterns.</p></section>
+
+<section><h2>Data</h2>
+<p>The FlyRank internship data are anonymized and designed for research and education. Public outputs must not contain client names, domains, URLs, private queries, credentials, or raw exports.</p></section>
+
+<section><h2>Methodology</h2>
+<ul>
+<li>Target: operational decline label defined by the approved dataset workflow.</li>
+<li>Features: observable performance/content variables with direct label-derived and productized flags excluded.</li>
+<li>Validation: client-grouped holdout to reduce entity overlap.</li>
+<li>Baseline: transparent recent-vs-previous performance ranking.</li>
+<li>Model: Random Forest with imputation and one-hot encoding.</li>
+<li>Metric: Precision@50.</li>
+</ul></section>
+
+<section><h2>Results</h2>
+<div class="card">
+<p><b>Baseline Precision@50</b></p><div class="metric">RUN NOTEBOOK</div>
+<p class="muted">Replace this value with the executed notebook result.</p>
+</div>
+<div class="card">
+<p><b>Model Precision@50</b></p><div class="metric">RUN NOTEBOOK</div>
+<p class="muted">Replace this value with the executed notebook result.</p>
+</div>
+<p>The final paper should include the same split, metric, and data definition used for both methods.</p>
+</section>
+
+<section><h2>Limitations & honest framing</h2>
+<p>The label is an operational definition, not a direct measure of a search-engine decision. Grouped validation improves the honesty of the estimate but does not establish causality. Model performance can vary across data snapshots, random seeds, and library versions. The resulting score should be treated as a review-prioritization signal.</p></section>
+
+<section><h2>Ranked recommendations</h2>
+<ol>
+<li>Review high-score items with recent impression decline.</li>
+<li>Review high-score items with recent click decline.</li>
+<li>Consider refresh review for high-score items with long update intervals.</li>
+<li>Monitor medium-score items before committing major editorial resources.</li>
+<li>Keep low-score items in the normal monitoring cycle.</li>
+</ol>
+</section>
+
+<section><h2>Reproducibility</h2>
+<p>Run <code>work/notebooks/capstone.ipynb</code> top-to-bottom on the approved FlyRank dataset. Do not commit raw warehouse files.</p>
+</section>
+
+<section><h2>Acknowledgments & data credit</h2>
+<p>Built on the FlyRank ML Internship dataset.</p>
+</section>
+</body>
+</html>
